@@ -13,9 +13,10 @@ Le résidentiel numérique :
 
 Economiquement : 
 
-    Contrairement aux concurrents, cette entreprise a déjà trouvé son modèle économique, et ne souhaite pas faire de 
-    vente groupée, ou monétiser sur le réseau social d’entraide. Ils souhaitent garder ce produit gratuit. Ils ont de 
-    l’avance grâce à des partenariats réalisés pendant 2 ans sur 10 territoires. Ce référentiel a été un vrai succès.
+    Contrairement à nos concurrents, nous avons déjà trouvé notre modèle économique,
+    nous ne souhaitons pas faire de vente groupée, ou monétiser sur le réseau social d’entraide.
+    Nous souhaitons garder ce produit gratuit. Nous avons de l’avance grâce à des partenariats 
+    réalisés pendant 2 ans sur 10 territoires. Ce référentiel a été un vrai succès.
     Le but est maintenant de s'étendre à toute la France. 
 
 Plusieurs pôles : 
