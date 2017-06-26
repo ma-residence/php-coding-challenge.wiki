@@ -1,6 +1,6 @@
 # Fiche de poste
 
-## Informations général
+## Informations générales
 
 Le résidentiel numérique :
 
