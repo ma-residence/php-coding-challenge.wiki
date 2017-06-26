@@ -75,7 +75,7 @@ Plusieurs pôles :
 * Mise en place de gamification : pousser les voisins à participer au réseau en gagnant des points
 * Collecter des informations, mise en place de graphique afin d'aider dans les choix stratégique de l'entreprise
 
-Aujourd’hui, nous avons atteint une homogénéité dans notre positionnement et notre monétisation. Nous recherchons des *développeurs Backend* et des *développeurs Frontend* pour renforcer notre équipe. Avant la fin de l’année 2017, nous devrions atteindre le break event et en 2018 nous aimerions accélérer le mouvement. Nous sommes en plein décollage ! C’est le moment d embarquer ! 
+Aujourd’hui, nous avons atteint une homogénéité dans notre positionnement et notre monétisation. Nous recherchons des **développeurs Backend** et des **développeurs Frontend** pour renforcer notre équipe. Avant la fin de l’année 2017, nous devrions atteindre le break event et en 2018 nous aimerions accélérer le mouvement. Nous sommes en plein décollage ! C’est le moment d embarquer ! 
 
 Voulez vous nous rejoindre ? 
 
