@@ -8,7 +8,7 @@ Le résidentiel numérique :
     Croissance rapide, marché en pleine expansion.
     Participation à l’émergence d’un nouveau type de réseau social de proximité.
     Ambiance Startup. ~30 personnes. Située à Levallois Perret.
-    3 personnes au produit Produit et 10 développeurs dont un responsable technique.
+    3 personnes au produit et 10 développeurs dont un responsable technique.
     Equipe IT jeune, compétente et passionnée.
 
 Economiquement : 
